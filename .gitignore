@@ -6,3 +6,5 @@ public/sql-wasm.wasm
 .DS_Store
 Thumbs.db
 *.log
+
+*.tsbuildinfo
